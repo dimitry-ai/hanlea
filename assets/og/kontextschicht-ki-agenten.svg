@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Wettlauf um die Kontextschicht</title>
+  <desc id="description">Hanlea Insights zu fachlichen Freigaben für KI-Agenten am Beispiel der Kennzahl Aktive Kunden.</desc>
+  <defs>
+    <linearGradient id="background" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14213a" />
+      <stop offset="1" stop-color="#090c1c" />
+    </linearGradient>
+    <linearGradient id="metric" x1="763" y1="238" x2="1137" y2="442" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#183849" />
+      <stop offset="1" stop-color="#242242" />
+    </linearGradient>
+    <linearGradient id="rule">
+      <stop stop-color="#7ad7f5" />
+      <stop offset="1" stop-color="#ab97ff" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)" />
+  <image href="../../hanlea_transparent.png" x="60" y="42" width="174" height="55" />
+  <g font-family="Arial, sans-serif">
+    <text x="1140" y="77" text-anchor="end" fill="#b9c3d8" font-size="16" letter-spacing="3">INSIGHTS</text>
+    <g fill="#f1f5ff" font-size="65" font-weight="bold" letter-spacing="-2">
+      <text x="60" y="260">Wettlauf um die</text>
+      <text x="60" y="335">Kontextschicht</text>
+    </g>
+    <text x="62" y="407" fill="#c1d0e7" font-size="28">Wer gibt Definitionen für KI-Agenten frei?</text>
+    <rect x="762" y="232" width="378" height="202" rx="25" fill="url(#metric)" stroke="#8ebbf6" stroke-width="2" />
+    <text x="798" y="288" fill="#a5def1" font-size="22">Kennzahl</text>
+    <text x="798" y="347" fill="#f1f5ff" font-size="46" font-weight="bold">Aktive Kunden</text>
+    <text x="798" y="396" fill="#c7d7ed" font-size="24">Produktnutzung · Version 2</text>
+    <rect x="930" y="208" width="186" height="50" rx="25" fill="#282145" stroke="#ab97ff" />
+    <path d="m951 233 5 5 9-11" fill="none" stroke="#d6c9ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="980" y="240" fill="#f3eeff" font-size="18" font-weight="bold">Freigegeben</text>
+    <rect x="60" y="532" width="1080" height="2" fill="url(#rule)" />
+    <text x="60" y="580" fill="#c1d0e7" font-size="19">Data Strategy &amp; Architecture</text>
+    <text x="1140" y="580" text-anchor="end" fill="#c1d0e7" font-size="19">hanlea.com/insights</text>
+  </g>
+</svg>

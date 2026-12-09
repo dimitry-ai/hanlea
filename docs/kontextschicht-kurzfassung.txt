@@ -1,0 +1,11 @@
+Wettlauf um die Kontextschicht
+
+Google, Snowflake, NVIDIA und AWS machen Geschäftsbegriffe für KI-Agenten nutzbar. Wer entscheidet, welche Definition gilt, wenn Fachbereiche denselben Begriff unterschiedlich verwenden?
+
+Ein Beispiel sind „aktive Kunden“. Für den Vertrieb zählen Konten mit laufendem Vertrag. Product zählt Konten, die in den vergangenen 30 Tagen eine Kernfunktion genutzt haben. Beide Definitionen sind sinnvoll. Auf die Frage „Wie viele Kunden sind aktiv?“ kann ein Agent deshalb zwei verschiedene Antworten geben.
+
+Google Cloud bringt vorhandene semantische Modelle in den Knowledge Catalog. Widersprüche bleiben samt Herkunft sichtbar. Snowflake hat Business Ontology angekündigt. Dort erhalten Definitionen zuständige Personen und einen Freigabestatus. NVIDIA erzeugt mit Auto Ontology einen Entwurf, den Fachleute prüfen und zertifizieren. AWS Context verknüpft Daten und Dokumente in einem Kontextgraphen. Der Dienst ist seit dem 1. Dezember allgemein verfügbar, die Ontologie-Funktionen sind in der Vorschau.
+
+Die Werkzeuge können eine Freigabe abbilden. Das Unternehmen legt fest, wer sie erteilt. Im Beispiel verantwortet Product die Nutzungskennzahl, der Vertrieb den Vertragsbestand. Das Datenteam prüft die Umsetzung. Ändert sich die Definition, braucht der Agent die freigegebene Version und ihren Gültigkeitszeitraum.
+
+Für ein Pilotprojekt genügt eine Kennzahl aus einem bestehenden Bericht. Dokumentieren Sie Berechnung, Quelle, Geltungsbereich und zuständige Person. Stellen Sie dem Agenten dann dieselbe Frage einmal mit und einmal ohne den Kontext „Produktnutzung“. Im ersten Fall sollte er die freigegebene Kennzahl mit Quelle und Version nennen. Im zweiten sollte er nachfragen, ob Vertragsbestand oder Produktnutzung gemeint ist. So lässt sich prüfen, ob die Freigabe in der Antwort des Agenten tatsächlich ankommt.

@@ -166,5 +166,31 @@ window.HANLEA_INSIGHTS = [
     "ogImage": "assets/og/databricks-genie.png",
     "readingMinutes": 7,
     "breadcrumbTitle": "Databricks Genie"
+  },
+  {
+    "id": "kontextschicht-ki-agenten",
+    "status": "ready",
+    "date": "2026-12-09",
+    "path": "insights/kontextschicht-ki-agenten/index.html",
+    "title": "Wettlauf um die Kontextschicht",
+    "seoTitle": "Kontextschicht für KI-Agenten: Wer gibt Definitionen frei?",
+    "description": "Wie Google, Snowflake, NVIDIA und AWS Geschäftskontext für KI-Agenten bereitstellen. Am Beispiel aktiver Kunden zeigen wir, wer Definitionen prüft und freigibt.",
+    "summary": "Google, Snowflake, NVIDIA und AWS liefern Geschäftskontext für KI-Agenten. Wer gibt die Definitionen dafür frei?",
+    "lead": "Google, Snowflake, NVIDIA und AWS machen Geschäftswissen für KI-Agenten nutzbar. Doch sobald Vertrieb und Product dieselbe Kennzahl unterschiedlich definieren, muss der Agent wissen, welche Definition er für seine Aufgabe verwenden darf. Wer gibt sie frei?",
+    "category": "Data Strategy & Architecture",
+    "image": "assets/illustrations/insight-kontextschicht.svg",
+    "coverImage": "assets/illustrations/insight-kontextschicht-feature.svg",
+    "imageWidth": 960,
+    "imageHeight": 600,
+    "author": "Hanlea",
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "related": [
+      "databricks-genie",
+      "medallion"
+    ],
+    "ogImage": "assets/og/kontextschicht-ki-agenten.png",
+    "breadcrumbTitle": "Kontextschicht für KI-Agenten",
+    "readingMinutes": 4
   }
 ];
