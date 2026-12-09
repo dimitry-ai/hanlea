@@ -169,7 +169,7 @@ window.HANLEA_INSIGHTS = [
   },
   {
     "id": "kontextschicht-ki-agenten",
-    "status": "draft",
+    "status": "ready",
     "date": "2026-12-09",
     "path": "insights/kontextschicht-ki-agenten/index.html",
     "title": "Wettlauf um die Kontextschicht",
