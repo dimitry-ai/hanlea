@@ -1,51 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="240 0 960 600" role="img" aria-labelledby="title description">
-  <title id="title">Fachliche Freigabe einer Kennzahl für KI-Agenten</title>
-  <desc id="description">Daten aus Kundenkonten und Nutzung fließen in die Kennzahl Aktive Kunden. Product gibt ihre Definition frei. Der Agent verwendet die freigegebene Version.</desc>
+  <title id="title">Freigegebene Kennzahl für KI-Agenten</title>
+  <desc id="description">Die Definition der Kennzahl Aktive Kunden für die Produktnutzung ist als Version 2 freigegeben.</desc>
   <defs>
     <linearGradient id="background" x2="1440" y2="600" gradientUnits="userSpaceOnUse">
       <stop stop-color="#14213a" />
       <stop offset="1" stop-color="#090c1c" />
     </linearGradient>
     <radialGradient id="glow">
-      <stop stop-color="#496db5" stop-opacity=".38" />
+      <stop stop-color="#496db5" stop-opacity=".44" />
       <stop offset="1" stop-color="#496db5" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="metric" x1="576" y1="264" x2="864" y2="427" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#183849" />
-      <stop offset="1" stop-color="#242242" />
+    <linearGradient id="card" x1="422" y1="192" x2="1018" y2="431" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#173647" />
+      <stop offset="1" stop-color="#22203e" />
+    </linearGradient>
+    <linearGradient id="outline" x1="422" y1="192" x2="1018" y2="431" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7ad7f5" />
+      <stop offset="1" stop-color="#ab97ff" />
     </linearGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M36 0H0V36" fill="none" stroke="#b9d5ff" stroke-opacity=".09" />
     </pattern>
   </defs>
   <rect width="1440" height="600" fill="url(#background)" />
-  <ellipse cx="720" cy="320" rx="600" ry="335" fill="url(#glow)" />
+  <ellipse cx="720" cy="320" rx="640" ry="335" fill="url(#glow)" />
   <rect width="1440" height="600" fill="url(#grid)" />
-  <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M536 291h14q9 0 9 10v35q0 10 10 10h7M536 399h14q9 0 9-10v-33q0-10 10-10" stroke="#7ad7f5" />
-    <path d="M720 203v61m-8-10 8 10 8-10" stroke="#ab97ff" />
-    <path d="M864 346h36m-10-8 10 8-10 8" stroke="#7ad7f5" />
-    <circle cx="559" cy="346" r="4.3" fill="#7ad7f5" stroke="none" />
+  <g fill="none" stroke-width="2.5" opacity=".58">
+    <path d="M0 400h216l92-92h114M139 249h132l59 59M1440 222h-209l-97 97h-116M1271 390h-68l-69-71" stroke="url(#outline)" />
+    <circle cx="330" cy="308" r="7" fill="#7ad7f5" />
+    <circle cx="1134" cy="319" r="7" fill="#ab97ff" />
   </g>
+  <rect x="422" y="185" width="596" height="247" rx="28" fill="url(#card)" stroke="url(#outline)" stroke-width="2" />
   <g font-family="Arial, sans-serif">
-    <g fill="#101c31" stroke="#7ad7f5" stroke-opacity=".52">
-      <rect x="375" y="249" width="161" height="84" rx="15" />
-      <rect x="375" y="357" width="161" height="84" rx="15" />
-      <rect x="905" y="303" width="160" height="86" rx="15" />
-    </g>
-    <g fill="#e2ecfe" font-size="21" font-weight="bold" text-anchor="middle">
-      <text x="455" y="298">Konten</text>
-      <text x="455" y="406">Nutzung</text>
-      <text x="985" y="353">KI-Agent</text>
-    </g>
-    <rect x="600" y="113" width="240" height="90" rx="18" fill="#221d39" stroke="#ab97ff" />
-    <circle cx="632" cy="158" r="15" fill="#302952" stroke="#ab97ff" />
-    <path d="m626 158 4 4 8-9" fill="none" stroke="#e1d7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-    <text x="658" y="151" fill="#f3eeff" font-size="20" font-weight="bold">Product</text>
-    <text x="658" y="178" fill="#d2c8ea" font-size="17">Fachliche Freigabe</text>
-    <rect x="576" y="264" width="288" height="165" rx="22" fill="url(#metric)" stroke="#8ebbf6" stroke-width="1.5" />
-    <text x="602" y="311" fill="#a5def1" font-size="18">Kennzahl</text>
-    <text x="602" y="354" fill="#f0f7ff" font-size="32" font-weight="bold">Aktive Kunden</text>
-    <text x="602" y="394" fill="#c7d7ed" font-size="20">Produktnutzung · Version 2</text>
+    <text x="472" y="252" fill="#a5def1" font-size="26">Kennzahl</text>
+    <text x="467" y="328" fill="#f1f5ff" font-size="64" font-weight="bold" letter-spacing="-1">Aktive Kunden</text>
+    <text x="472" y="386" fill="#c7d7ed" font-size="32">Produktnutzung · Version 2</text>
+    <rect x="710" y="153" width="263" height="64" rx="32" fill="#282145" stroke="#ab97ff" stroke-width="2" />
+    <path d="m738 185 7 7 14-16" fill="none" stroke="#e1d7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="777" y="195" fill="#f3eeff" font-size="29" font-weight="bold">Freigegeben</text>
   </g>
 </svg>

@@ -683,6 +683,18 @@
   }
 }
 
+@media (max-width:767px){
+  .insight-feature{
+    grid-template-columns:1fr;
+  }
+
+  .insight-feature-visual{
+    aspect-ratio:16 / 10;
+    border-right:0;
+    border-bottom:1px solid var(--line);
+  }
+}
+
 @media (max-width:680px){
   .insights-topics-heading{
     margin-top:42px;
@@ -722,16 +734,6 @@
 
   .insights-intro-grid > p{
     font-size:1rem;
-  }
-
-  .insight-feature{
-    grid-template-columns:1fr;
-  }
-
-  .insight-feature-visual{
-    aspect-ratio:16 / 10;
-    border-right:0;
-    border-bottom:1px solid var(--line);
   }
 
   .insight-feature h3{

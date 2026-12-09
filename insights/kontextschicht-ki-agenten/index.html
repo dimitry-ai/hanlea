@@ -9,7 +9,7 @@
   <meta name="robots" content="noindex, follow" />
   <meta name="theme-color" content="#070814" />
   <link rel="canonical" href="https://www.hanlea.com/insights/kontextschicht-ki-agenten/" />
-  <meta property="og:title" content="Wettlauf um die Kontextschicht: Google, Snowflake, NVIDIA und AWS bauen Ontologien für Agenten – offen bleibt, wer Definitionen freigibt | Hanlea Insights" />
+  <meta property="og:title" content="Wettlauf um die Kontextschicht | Hanlea Insights" />
   <meta property="og:description" content="Wie Google, Snowflake, NVIDIA und AWS Geschäftskontext für KI-Agenten bereitstellen. Am Beispiel aktiver Kunden zeigen wir, wer Definitionen prüft und freigibt." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://www.hanlea.com/insights/kontextschicht-ki-agenten/" />
@@ -18,7 +18,7 @@
   <meta property="og:image" content="https://www.hanlea.com/assets/og/kontextschicht-ki-agenten.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Wettlauf um die Kontextschicht: Google, Snowflake, NVIDIA und AWS bauen Ontologien für Agenten – offen bleibt, wer Definitionen freigibt" />
+  <meta property="og:image:alt" content="Wettlauf um die Kontextschicht" />
   <meta property="article:modified_time" content="2026-12-09" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Kontextschicht für KI-Agenten: Wer gibt Definitionen frei?" />
@@ -42,7 +42,7 @@
         "url": "https://www.hanlea.com/insights/",
         "name": "Hanlea Insights"
       },
-      "headline": "Wettlauf um die Kontextschicht: Google, Snowflake, NVIDIA und AWS bauen Ontologien für Agenten – offen bleibt, wer Definitionen freigibt",
+      "headline": "Wettlauf um die Kontextschicht",
       "description": "Wie Google, Snowflake, NVIDIA und AWS Geschäftskontext für KI-Agenten bereitstellen. Am Beispiel aktiver Kunden zeigen wir, wer Definitionen prüft und freigibt.",
       "abstract": "Google, Snowflake, NVIDIA und AWS machen Geschäftswissen für KI-Agenten nutzbar. Doch sobald Vertrieb und Product dieselbe Kennzahl unterschiedlich definieren, muss der Agent wissen, welche Definition er für seine Aufgabe verwenden darf. Wer gibt sie frei?",
       "inLanguage": "de-DE",
@@ -68,10 +68,10 @@
       },
       "dateCreated": "2026-12-09",
       "dateModified": "2026-12-09",
-      "wordCount": 601,
+      "wordCount": 703,
       "isBasedOn": {
         "@type": "CreativeWork",
-        "name": "Ursprünglicher Hanlea-Beitragsentwurf: Wettlauf um die Kontextschicht: Google, Snowflake, NVIDIA und AWS bauen Ontologien für Agenten – offen bleibt, wer Definitionen freigibt"
+        "name": "Ursprünglicher Hanlea-Beitragsentwurf: Wettlauf um die Kontextschicht"
       }
     },
     {
@@ -142,7 +142,7 @@
           <ol><li><a href="../../index.html">Startseite</a></li><li><a href="../index.html">Insights</a></li><li><span aria-current="page">Kontextschicht für KI-Agenten</span></li></ol>
         </nav>
         <div class="insight-tags"><span>Data Strategy &amp; Architecture</span><span class="draft-label">Entwurf</span></div>
-        <h1 id="article-title">Wettlauf um die Kontextschicht: Google, Snowflake, NVIDIA und AWS bauen Ontologien für Agenten – offen bleibt, wer Definitionen freigibt</h1>
+        <h1 id="article-title">Wettlauf um die Kontextschicht</h1>
         <p class="article-lead">Google, Snowflake, NVIDIA und AWS machen Geschäftswissen für KI-Agenten nutzbar. Doch sobald Vertrieb und Product dieselbe Kennzahl unterschiedlich definieren, muss der Agent wissen, welche Definition er für seine Aufgabe verwenden darf. Wer gibt sie frei?</p>
         <div class="article-meta"><span>Von <a href="../../index.html#ueber-uns" rel="author">Hanlea</a></span><span>4 Min. Lesezeit</span><time datetime="2026-12-09">9. Dezember 2026</time></div>
       </header>
@@ -186,7 +186,8 @@
           <section id="freigabe" aria-labelledby="approval-title">
             <h2 id="approval-title">Wer gibt die Definition frei?</h2>
             <p>Die Ansätze liefern Mechanismen für Prüfung und Freigabe. Die fachliche Zuständigkeit muss jedes Unternehmen selbst festlegen. Im Beispiel kann Product die Nutzungskennzahl verantworten, während der Vertrieb den Vertragsbestand definiert. Ein Data Steward hält beide Geltungsbereiche fest. Das Datenteam prüft, ob die Berechnungen das fachlich Vereinbarte umsetzen. <a href="https://7wdata.be/data-governance/semantic-layer-for-ai-agents-who-signs-off/" target="_blank" rel="noopener">7wData zur Verantwortung für Definitionen</a></p>
-            <p>Wenn Product die Liste der Kernfunktionen ändert, kann sich die Zahl aktiver Kunden ändern, obwohl die Nutzung gleich bleibt. Die zuständige Person prüft die Änderung und legt fest, ab wann die neue Version gilt. Der Agent sollte die verwendete Version nennen und kenntlich machen, wenn zwei Zeiträume dadurch nur eingeschränkt vergleichbar sind.</p>
+            <p>Angenommen, Product zählt künftig auch den Export von Berichten als Kernfunktion. Aus denselben Nutzungsdaten ergeben sich für November nach der bisherigen Definition 1.200 aktive Kundenkonten und nach der neuen 1.450. Wenn der Agent bei einem Monatsvergleich beide Versionen mischt, kann die neue Zählweise wie ein Anstieg der Nutzung aussehen.</p>
+            <p>Product legt fest, ab wann die neue Definition gilt und ob frühere Monate nach derselben Logik neu berechnet werden. Das Datenteam hinterlegt beide Versionen mit Formel und Gültigkeitsdatum. So kann der Agent einen historischen Bericht reproduzieren und bei einem Monatsvergleich angeben, welche Version den Zahlen zugrunde liegt.</p>
           </section>
 
           <section id="pilot" aria-labelledby="pilot-title">
@@ -197,6 +198,7 @@
               <li><strong>„Wie viele Kunden sind aktiv?“</strong> Wenn Vertragsbestand und Produktnutzung beide infrage kommen, fragt der Agent nach, welche Sicht gemeint ist.</li>
               <li><strong>„Wie hat sich die Aktivität seit dem letzten Quartal verändert?“</strong> Der Agent prüft, ob für beide Zeiträume dieselbe Definition gilt, und weist einen Versionswechsel aus.</li>
             </ol>
+            <p>Für die Abnahme kann das Team einen abgeschlossenen Monat mit bekannten Zahlen verwenden. Spielen Sie beide Versionen der Kennzahl durch und prüfen Sie die Antworten gegen den jeweiligen Referenzbericht. Ein eigener Testfall deckt den Übergang ab. Wenn nur Werte nach unterschiedlichen Definitionen vorliegen, benennt der Agent die Abweichung und beziffert die Entwicklung erst, sobald vergleichbare Werte verfügbar sind.</p>
             <p>Mit diesen Fällen lässt sich prüfen, ob der Agent die richtige Definition auswählt und ob ein Mensch seine Antwort überprüfen kann. Wie sich diese Verantwortung auf fortlaufende Agenten-Aufgaben auswirkt, zeigt unser Beitrag zu <a href="../databricks-genie/index.html">Databricks Genie und Geschäftsregeln</a>.</p>
           </section>
 
