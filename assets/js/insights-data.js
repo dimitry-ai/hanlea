@@ -173,10 +173,10 @@ window.HANLEA_INSIGHTS = [
     "date": "2026-12-09",
     "path": "insights/kontextschicht-ki-agenten/index.html",
     "title": "Wettlauf um die Kontextschicht",
-    "seoTitle": "Kontextschicht für KI-Agenten: Wer gibt Definitionen frei?",
-    "description": "Wie Google, Snowflake, NVIDIA und AWS Geschäftskontext für KI-Agenten bereitstellen. Am Beispiel aktiver Kunden zeigen wir, wer Definitionen prüft und freigibt.",
-    "summary": "Google, Snowflake, NVIDIA und AWS liefern Geschäftskontext für KI-Agenten. Wer gibt die Definitionen dafür frei?",
-    "lead": "Google, Snowflake, NVIDIA und AWS machen Geschäftswissen für KI-Agenten nutzbar. Doch sobald Vertrieb und Product dieselbe Kennzahl unterschiedlich definieren, muss der Agent wissen, welche Definition er für seine Aufgabe verwenden darf. Wer gibt sie frei?",
+    "seoTitle": "Kontextschicht für KI-Agenten: Semantik und Governance | Hanlea",
+    "description": "Context Layer und semantische Modelle für KI-Agenten: Databricks, Google, Snowflake, AWS und Microsoft im Vergleich. Mit Empfehlungen zu Architektur und Governance.",
+    "summary": "Databricks, Google, Snowflake, AWS und Microsoft im Vergleich: Wo Geschäftsdefinitionen gepflegt werden und wie KI-Agenten sie verlässlich nutzen.",
+    "lead": "Databricks, Google, Snowflake, AWS und Microsoft erweitern ihre Plattformen um Geschäftskontext für KI-Agenten. Für Unternehmen wird damit eine Architekturentscheidung konkret: Wo werden Definitionen gepflegt, wer gibt sie frei und wie erreichen sie jeden Agenten? Am Beispiel aktiver Kunden zeigen wir, wie bestehende Datenmodelle, Governance und messbare Antwortqualität zusammenpassen.",
     "category": "Data Strategy & Architecture",
     "image": "assets/illustrations/insight-kontextschicht.svg",
     "coverImage": "assets/illustrations/insight-kontextschicht-feature.svg",
@@ -184,13 +184,13 @@ window.HANLEA_INSIGHTS = [
     "imageHeight": 600,
     "author": "Hanlea",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-10",
     "related": [
       "databricks-genie",
       "medallion"
     ],
     "ogImage": "assets/og/kontextschicht-ki-agenten.png",
     "breadcrumbTitle": "Kontextschicht für KI-Agenten",
-    "readingMinutes": 4
+    "readingMinutes": 14
   }
 ];
