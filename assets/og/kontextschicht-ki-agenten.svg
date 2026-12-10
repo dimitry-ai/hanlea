@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
-  <title id="title">Wettlauf um die Kontextschicht</title>
-  <desc id="description">Hanlea Insights zu fachlichen Freigaben für KI-Agenten am Beispiel der Kennzahl Aktive Kunden.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" role="img" aria-labelledby="context-title context-description">
+  <title id="context-title">Wettlauf um die Kontextschicht</title>
+  <desc id="context-description">Hanlea Insights: Vorhandene Datenmodelle, gemeinsame Definitionen und fachliche Freigaben als Grundlage für KI-Agenten.</desc>
   <defs>
-    <linearGradient id="background" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#14213a" />
-      <stop offset="1" stop-color="#090c1c" />
+    <linearGradient id="bg" x2="1440" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101c34" /><stop offset="1" stop-color="#090c1c" />
     </linearGradient>
-    <linearGradient id="metric" x1="763" y1="238" x2="1137" y2="442" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#183849" />
-      <stop offset="1" stop-color="#242242" />
+    <linearGradient id="flow" x1="160" y1="360" x2="800" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7ad7f5" /><stop offset="1" stop-color="#a58fff" />
     </linearGradient>
-    <linearGradient id="rule">
-      <stop stop-color="#7ad7f5" />
-      <stop offset="1" stop-color="#ab97ff" />
-    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#6299e8" stop-opacity=".13" /><stop offset="1" stop-color="#6299e8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#b9d5ff" stroke-opacity=".055" />
+    </pattern>
   </defs>
-  <rect width="1200" height="630" fill="url(#background)" />
+  <path fill="url(#bg)" d="M0 0h1200v630H0z" />
+  <path fill="url(#grid)" d="M0 0h1200v630H0z" />
+  <ellipse cx="880" cy="310" rx="430" ry="330" fill="url(#glow)" />
   <image href="../../hanlea_transparent.png" x="60" y="42" width="174" height="55" />
   <g font-family="Arial, sans-serif">
     <text x="1140" y="77" text-anchor="end" fill="#b9c3d8" font-size="16" letter-spacing="3">INSIGHTS</text>
@@ -24,15 +26,46 @@
       <text x="60" y="335">Kontextschicht</text>
     </g>
     <text x="62" y="407" fill="#c1d0e7" font-size="28">Wer gibt Definitionen für KI-Agenten frei?</text>
-    <rect x="762" y="232" width="378" height="202" rx="25" fill="url(#metric)" stroke="#8ebbf6" stroke-width="2" />
-    <text x="798" y="288" fill="#a5def1" font-size="22">Kennzahl</text>
-    <text x="798" y="347" fill="#f1f5ff" font-size="46" font-weight="bold">Aktive Kunden</text>
-    <text x="798" y="396" fill="#c7d7ed" font-size="24">Produktnutzung · Version 2</text>
-    <rect x="930" y="208" width="186" height="50" rx="25" fill="#282145" stroke="#ab97ff" />
-    <path d="m951 233 5 5 9-11" fill="none" stroke="#d6c9ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-    <text x="980" y="240" fill="#f3eeff" font-size="18" font-weight="bold">Freigegeben</text>
-    <rect x="60" y="532" width="1080" height="2" fill="url(#rule)" />
+    <path d="M60 534h1080" stroke="#7ad7f5" stroke-opacity=".3" />
     <text x="60" y="580" fill="#c1d0e7" font-size="19">Data Strategy &amp; Architecture</text>
     <text x="1140" y="580" text-anchor="end" fill="#c1d0e7" font-size="19">hanlea.com/insights</text>
+  </g>
+  <g transform="translate(644 147) scale(.59)">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M282 308h38M640 308h46v-64h38M686 308v64h38" stroke="url(#flow)" stroke-opacity=".65" stroke-width="1.7" />
+      <path d="M480 148v32" stroke="#a58fff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="3 6" />
+      <circle cx="686" cy="308" r="3" fill="#b19cff" stroke="none" />
+      <rect x="130" y="235" width="152" height="146" rx="18" fill="#101e33" stroke="#7ad7f5" stroke-opacity=".28" />
+      <g stroke="#8ebed6" stroke-opacity=".75" stroke-width="1.5">
+        <path d="M174 274v65c0 10 64 10 64 0v-65" />
+        <ellipse cx="206" cy="274" rx="32" ry="10" fill="#7ad7f5" fill-opacity=".035" />
+        <path d="M174 296c0 10 64 10 64 0M174 318c0 10 64 10 64 0" />
+      </g>
+      <path d="m480 252 160 92-160 92-160-92 160-92Z" fill="#101c30" stroke="#8ca6c5" stroke-opacity=".3" stroke-width="1.4" />
+      <path d="m480 216 160 92-160 92-160-92 160-92Z" fill="#112238" stroke="#7ad7f5" stroke-opacity=".4" stroke-width="1.4" />
+      <path d="m480 180 160 92-160 92-160-92 160-92Z" fill="#142a3b" stroke="url(#flow)" stroke-opacity=".8" stroke-width="1.6" />
+      <path d="m480 227-72 42 72 42 72-42-72-42ZM408 269h144M480 227v84" stroke="#8dbdd3" stroke-opacity=".5" stroke-width="1.4" />
+      <g fill="#a5d6e8" stroke="#a5d6e8" stroke-width="1">
+        <circle cx="480" cy="227" r="4" /><circle cx="408" cy="269" r="4" />
+        <circle cx="552" cy="269" r="4" /><circle cx="480" cy="311" r="4" />
+        <circle cx="480" cy="269" r="6" fill="#203c50" />
+      </g>
+      <circle cx="480" cy="121" r="27" fill="#1e1d36" stroke="#a58fff" stroke-opacity=".7" stroke-width="1.5" />
+      <path d="m469 121 8 8 15-17" stroke="#c8b9ef" stroke-width="2" />
+      <g fill="#151f34" stroke="#a58fff" stroke-opacity=".5" stroke-width="1.5">
+        <path d="m760 204 36 20v40l-36 20-36-20v-40l36-20Z" />
+        <path d="m760 332 36 20v40l-36 20-36-20v-40l36-20Z" />
+      </g>
+      <g stroke="#b4a9d8" stroke-opacity=".85" stroke-width="1.5">
+        <path d="m760 227 15 9v17l-15 9-15-9v-17l15-9ZM745 236l15 9 15-9M760 245v17" />
+        <path d="m760 355 15 9v17l-15 9-15-9v-17l15-9ZM745 364l15 9 15-9M760 373v17" />
+      </g>
+      <path d="M130 540h700" stroke="url(#flow)" stroke-opacity=".25" />
+    </g>
+    <g font-family="Arial, sans-serif" font-size="18" fill="#b9c3d8" text-anchor="middle">
+      <text x="206" y="506">Datenmodelle</text>
+      <text x="480" y="506">Gemeinsamer Kontext</text>
+      <text x="760" y="506">KI-Agenten</text>
+    </g>
   </g>
 </svg>
